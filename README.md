@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/DionysOS-EU/branding/main/icons/pythia.svg" width="96" alt="">
+<img src="https://raw.githubusercontent.com/DionysOS-EU/branding/main/icons/pythia.png" width="96" alt="">
 
 # Pythia
 
