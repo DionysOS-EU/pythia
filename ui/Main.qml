@@ -1,6 +1,7 @@
 import QtQuick
 import QtQuick.Controls
 import QtQuick.Layouts
+import org.kde.kirigami as Kirigami
 import DionysOS
 import "engine.js" as Engine
 import "texts.js" as Texts
@@ -154,7 +155,7 @@ ApplicationWindow {
         spacing: 14
 
         Item { Layout.fillHeight: true }
-        Image { Layout.alignment: Qt.AlignHCenter; source: "file:///usr/share/dionysos/icons/pythia.svg"; sourceSize: Qt.size(96, 96) }
+        Kirigami.Icon { Layout.alignment: Qt.AlignHCenter; implicitWidth: 96; implicitHeight: 96; source: "dionysos-pythia" }
         Words {
             Layout.fillWidth: true
             Layout.bottomMargin: 10
